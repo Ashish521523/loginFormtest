@@ -1,0 +1,55 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.register-bg {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.register-card {
+  border-radius: 15px;
+}
+
+.register-card h2 {
+  color: #333;
+  font-size: 28px;
+}
+
+.form-label {
+  font-weight: 600;
+}
+
+.form-control {
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.form-control:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 5px rgba(102, 126, 234, 0.3);
+}
+
+.btn-primary {
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  background: #667eea;
+  border: none;
+}
+
+.btn-primary:hover {
+  background: #5145cd;
+}
+
+@media (max-width: 576px) {
+  .register-card .card-body {
+    padding: 25px 20px !important;
+  }
+
+  .register-card h2 {
+    font-size: 23px;
+  }
+}

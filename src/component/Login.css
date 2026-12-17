@@ -1,0 +1,66 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.login-bg {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.login-card {
+  border: none;
+  border-radius: 15px;
+}
+
+.login-card h2 {
+  color: #333;
+  font-size: 30px;
+}
+
+.form-label {
+  font-weight: 600;
+  color: #444;
+}
+
+.form-control {
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.form-control:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 5px rgba(102, 126, 234, 0.3);
+}
+
+.login-btn {
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  background: #667eea;
+  border: none;
+}
+
+.login-btn:hover {
+  background: #5145cd;
+}
+
+.signup-link {
+  text-decoration: none;
+  color: #667eea;
+  font-weight: 600;
+}
+
+.signup-link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 576px) {
+  .login-card .card-body {
+    padding: 25px 20px !important;
+  }
+
+  .login-card h2 {
+    font-size: 24px;
+  }
+}
